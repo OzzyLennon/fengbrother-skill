@@ -1,0 +1,18 @@
+# Audio files
+*.mp3
+*.wav
+*.m4a
+*.ogg
+
+# Temporary files
+*.b64
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# API keys (never commit)
+*.pem
+*.key
+.env
